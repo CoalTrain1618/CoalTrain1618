@@ -36,14 +36,23 @@ Oh... by the way, here's a little browser game I'm working on too [Match-Thy-Mem
 
 <hr style="border: 2px solid gray">
 
-### My Technical Pilosophy 
+### My Tool Box
 
-... Ahem .... two moments please, whilst I channel my inner Diogenes.
 
-🧠 Critical thinking comes first. I approach problems with logic, curiosity, and a willingness to explore multiple angles before settling on a solution.
 
-📚 Every opportunity is a lesson. Whether it’s a successful build or a failed deployment, I treat each experience as a chance to grow.
+### My Technical Pilosophy 🪶
 
-🔁 Practice makes progress. I code daily — not to chase perfection, but to build fluency, confidence, and deeper understanding.
+... Ahem .... two moments please, whilst I channel my inner Diogenes. These are my great five.
 
-⚠️ Every failure is a success in disguise. Mistakes are part of the process, and often the most valuable part.
+- I believe that good code starts with clear thinking. Before I write a single line, I try to understand the problem fully — not just what needs to be built, but why it matters and how it fits into the bigger picture.
+
+- Critical thinking is at the heart of my approach. I value logic, structure, and the ability to ask the right questions. Every bug, every unexpected result, is a chance to learn — not a setback, but a signal.
+
+- I practice daily. Not because I’m chasing perfection, but because I know that consistency builds fluency. The early mornings I spend coding aren’t just about progress — they’re about building a mindset that’s resilient, curious, and quietly confident.
+
+- Failure doesn’t intimidate me. I’ve learned that the most valuable lessons often come from the things that didn’t work. Each mistake is a breadcrumb leading toward deeper understanding.
+
+- Above all, I treat programming as a craft. Something to be honed, respected, and approached with care. I’m not here to rush — I’m here to build things that last.
+
+_“Programming isn’t about what you know; it’s about what you can figure out.”_
+— **Chris Pine**
