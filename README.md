@@ -78,3 +78,12 @@ Adaptability matters more than familiarity. Every project demands its own approa
 
 _“Programming isn’t about what you know; it’s about what you can figure out.”_
 — **Chris Pine**
+
+### My Journey Thus Far 🛤️
+
+I've come a long way since my first delves into programming and writing code. Over the past two years, I've changed and adapted my mindset many times, thanks to the many highs and lows of the journey.
+
+I've gone from being a book-reading programmer, hesitant to attempt my own ideas, to someone who now has the confidence to put action behind them — and learn whatever I need to make them a reality. Along the way, I've utilised great learning resources such as FreeCodeCamp — which I'm a proud donor to — as well as committing to different qualifications to try and make this my career.
+
+I'm very proud of how far I've come and the diligence and discipline I have nurtured. However, I know the road ahead is long and possibly endless. But the possibility of an endless road full of trials and tribulations excites me even more.
+
